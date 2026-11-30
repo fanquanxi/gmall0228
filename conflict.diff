@@ -1,0 +1,20 @@
+From c0a7284e28829221da57716212ce1373e824e79e Mon Sep 17 00:00:00 2001
+From: fanqx <759501950@qq.com>
+Date: Mon, 30 Nov 2026 17:15:44 +0800
+Subject: [PATCH] patch: test1 line2 -> from patch
+
+---
+ test1 | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/test1 b/test1
+index cb4fa9a..6a5223f 100644
+--- a/test1
++++ b/test1
+@@ -1,2 +1,2 @@
+ hello word
+-hello python from master2
++hello python from patch
+-- 
+2.55.0.windows.3
+
