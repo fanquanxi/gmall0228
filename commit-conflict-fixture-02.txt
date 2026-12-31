@@ -1,3 +1,4 @@
 # Git commit conflict test
 scenario=local-version
+scenario=incoming-version
 Resolve the scenario line before committing.
