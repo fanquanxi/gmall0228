@@ -1,0 +1,3 @@
+# Git commit conflict test
+scenario=baseline
+Resolve the scenario line before committing.
